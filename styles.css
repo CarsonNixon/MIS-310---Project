@@ -81,3 +81,18 @@ main img {
     justify-self: center;
     align-self: center;
 }
+
+.reason-text {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 80%;
+    margin: 30px auto;
+}
+
+.reason-box {
+    border: 3px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
