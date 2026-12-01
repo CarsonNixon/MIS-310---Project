@@ -32,7 +32,7 @@
     margin: 30px auto;
 }
 
-.favorite-teams, .reasonsBTN {
+.favorite-teams, .reasonBTNS {
     display: flex;
     justify-content: center;
     gap: 30px;
