@@ -16,3 +16,24 @@ function changeLogos() {
         retro = false;
     }
 }
+
+const ncstateButton = document.querySelector("#NCStateButton");
+const ncstateReason = document.querySelector("#NCStateReason");
+
+ncstateButton.addEventListener("click", function () {
+    ncstateReason.classList.toggle("visible");
+});
+
+const oleMissButton = document.querySelector("#OleMissButton");
+const oleMissReason = document.querySelector("#OleMissReason");
+
+oleMissButton.addEventListener("click", function () {
+    oleMissReason.classList.toggle("visible");
+});
+
+const uncwButton = document.querySelector("#UNCWButton");
+const uncwReason = document.querySelector("#UNCWReason");   
+
+uncwButton.addEventListener("click", function () {
+    uncwReason.classList.toggle("visible");
+});

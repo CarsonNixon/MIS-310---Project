@@ -96,3 +96,12 @@ main img {
     border-radius: 10px;
     text-align: center;
 }
+
+.reason-box {
+    display: none;
+}
+
+.visable {
+    display: block;
+}
+
