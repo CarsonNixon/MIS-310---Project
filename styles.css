@@ -98,10 +98,10 @@ main img {
 }
 
 .reason-box {
-    display: none;
+    visibility: hidden;
 }
 
 .visible {
-    display: block;
+    visibility: visible;
 }
 
