@@ -17,22 +17,22 @@ function changeLogos() {
     }
 }
 
-const ncstateButton = document.querySelector("#NCStateButton");
-const ncstateReason = document.querySelector("#NCStateReason");
+const ncstateButton = document.querySelector("#ncstate-btn");
+const ncstateReason = document.querySelector("#ncstate-reason");
 
 ncstateButton.addEventListener("click", function () {
     ncstateReason.classList.toggle("visible");
 });
 
-const oleMissButton = document.querySelector("#OleMissButton");
-const oleMissReason = document.querySelector("#OleMissReason");
+const oleMissButton = document.querySelector("#olemiss-btn");
+const oleMissReason = document.querySelector("#olemiss-reason");
 
 oleMissButton.addEventListener("click", function () {
     oleMissReason.classList.toggle("visible");
 });
 
-const uncwButton = document.querySelector("#UNCWButton");
-const uncwReason = document.querySelector("#UNCWReason");   
+const uncwButton = document.querySelector("#uncw-btn");
+const uncwReason = document.querySelector("#uncw-reason");   
 
 uncwButton.addEventListener("click", function () {
     uncwReason.classList.toggle("visible");
