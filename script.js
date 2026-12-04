@@ -11,7 +11,7 @@ function changeLogos() {
     else {
         document.getElementById("NCState").src = "Images/NC-State-University-Emblema.jpg" ;
         document.getElementById("OleMiss").src = "Images/athletics_logo_2014resized.jpg";
-        document.getElementById("UNCW").src = "Images/athletics_logo_2014resized.jpg" ;
+        document.getElementById("UNCW").src = "Images/1890777.jpg" ;
 
         retro = false;
     }
