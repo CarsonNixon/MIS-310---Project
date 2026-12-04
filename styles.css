@@ -105,3 +105,68 @@ main img {
     visibility: visible;
 }
 
+.Intro {
+    color: white;
+}
+ 
+.feedback-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    width: 80%;
+    margin: 30px auto;
+}
+ 
+.feedback-section form,
+.referee-card {
+    flex: 1 1 300px;
+    max-width: 450px;
+    margin: 0;
+    padding: 20px;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+ 
+.feedback-section textarea {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+ 
+.referee-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+ 
+#referee {
+    width: 100%;
+    max-width: 300px;
+}
+ 
+#referee-call {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+ 
+.pose {
+    display: none;
+}
+ 
+.pose-ready,
+#referee.agree .pose-agree,
+#referee.disagree .pose-disagree,
+#referee.some .pose-some {
+    display: inline;
+}
+ 
+#referee.agree .pose-ready,
+#referee.disagree .pose-ready,
+#referee.some .pose-ready {
+    display: none;
+}
+

@@ -66,24 +66,18 @@ allowfullscreen>
 
 <p>Share your opinions on this week's college football rankings and coaching decisions.</p>
 
+<div class="feedback-section">
+ 
 <form method="post" action="https://miswebapps.uncw.edu/mis310/form-submit.aspx">
-
     <p>
         <label for="name">Your Name:</label>
-        <input type="text" id="name" name="name" required> 
+        <input type="text" id="name" name="name" required>
     </p>
-
-<br></br>
-
     <p>
         <label for="team">Your Favorite Team:</label>
-        <input type="team" id="team" name="team" required>
+        <input type="text" id="team" name="team" required>
     </p>
-
-<br></br>
-
     <p>Do you agree with the current Top 25 rankings?</p>
-
     <p>
         <input type="radio" id="agree" name="rankings" value="agree" required>
         <label for="agree">Yes, I agree</label>
@@ -96,20 +90,48 @@ allowfullscreen>
         <input type="radio" id="some" name="rankings" value="some">
         <label for="some">Some of it</label>
     </p>
-
-    <br></br>
-
     <p>
         <label for="comments">Additional Comments:</label><br>
-        <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+        <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
     </p>
-
-    <br></br>
-
     <p>
         <button type="submit">Submit Feedback</button>
+        <button type="reset">Reset Form</button>
     </p>
 </form>
+ 
+<figure class="referee-card">
+    <svg id="referee" viewBox="0 0 240 300" role="img" aria-label="Referee waiting for your call">
+        <rect width="240" height="300" fill="#2e7d32"/>
+        <path d="M0 250 H240" stroke="white" stroke-width="4"/>
+ 
+        <!-- legs and shoes -->
+        <path d="M105 190 L98 265 M135 190 L142 265" stroke="#222" stroke-width="20"/>
+        <path d="M82 270 H108 M132 270 H158" stroke="black" stroke-width="10"/>
+ 
+        <!-- striped shirt -->
+        <rect x="85" y="100" width="70" height="95" fill="white"/>
+        <path d="M92 100 V195 M111 100 V195 M129 100 V195 M148 100 V195" stroke="black" stroke-width="9"/>
+ 
+        <!-- head and cap -->
+        <circle cx="120" cy="72" r="26" fill="#e0ac69"/>
+        <path d="M94 66 Q120 24 146 66 Z" fill="white" stroke="black" stroke-width="3"/>
+        <circle cx="111" cy="74" r="3"/>
+        <circle cx="129" cy="74" r="3"/>
+        <path d="M110 86 Q120 91 130 86" fill="none" stroke="black" stroke-width="2"/>
+ 
+        <!-- arms: only one pose shows at a time -->
+        <g fill="none" stroke="#e0ac69" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+            <path class="pose pose-ready" d="M88 110 L70 180 M152 110 L170 180"/>
+            <path class="pose pose-agree" d="M88 112 L66 80 L68 28 M152 112 L174 80 L172 28"/>
+            <path class="pose pose-disagree" d="M88 115 L20 132 M152 115 L220 132"/>
+            <path class="pose pose-some" d="M88 112 L58 150 L35 115 M152 112 L182 150 L205 115"/>
+        </g>
+    </svg>
+    <figcaption id="referee-call" aria-live="polite">Make your call!</figcaption>
+</figure>
+ 
+</div>
 
     
 
